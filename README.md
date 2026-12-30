@@ -32,14 +32,14 @@
 如果目标 Agent 支持 GitHub Skill 安装命令，可直接执行：
 
 ```text
-npx skills add wzimo519-arch/experiment-report-body
+npx skills add wzimo518-hub/experiment-report-body
 ```
 
 也可以直接对该 Agent 说：
 
 ```text
 请从 GitHub 安装 school-easier 这个 skill：
-https://github.com/wzimo519-arch/experiment-report-body
+https://github.com/wzimo518-hub/experiment-report-body
 ```
 
 这条自然语言请求只有在 Agent 具备 GitHub 访问能力和全局技能目录时才能自动完成。否则请使用下面的通用安装方式。
@@ -48,7 +48,7 @@ https://github.com/wzimo519-arch/experiment-report-body
 
 ```powershell
 $env:npm_config_registry='https://registry.npmmirror.com'
-npx --yes skills add wzimo519-arch/experiment-report-body
+npx --yes skills add wzimo518-hub/experiment-report-body
 ```
 
 如果 `npx` 报 `ENOTCACHED`，但本机以前运行过 `skills`，可以直接调用 npm 缓存中最新的 CLI。`npx --offline skills` 按包名查找时不会复用带随机哈希的 `_npx` 缓存，因此会误报缓存不存在：
@@ -58,7 +58,7 @@ $skillsCli = Get-ChildItem "$env:LOCALAPPDATA\npm-cache\_npx" -Recurse -Filter s
   Sort-Object LastWriteTime -Descending |
   Select-Object -First 1
 if (-not $skillsCli) { throw '未找到缓存的 skills CLI，请联网安装或手动导入。' }
-& $skillsCli.FullName add wzimo519-arch/experiment-report-body
+& $skillsCli.FullName add wzimo518-hub/experiment-report-body
 ```
 
 ## 安装方式
