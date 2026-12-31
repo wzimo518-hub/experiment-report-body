@@ -54,7 +54,7 @@
 - 增加目录型 Skill 与单文件自定义指令两种通用导入方式。
 - 增加适用于 DSH、WorkBuddy、TARE 等 Agent 的通用安装说明。
 - 增加 PowerShell 通用安装命令。
-- 完成全局技能登记，来源记录为 GitHub 仓库 `wzimo519-arch/experiment-report-body`。
+- 完成全局技能登记，来源记录为 GitHub 仓库 `wzimo518-hub/experiment-report-body`。
 - 执行 `skills update experiment-report-body -g`，确认全局技能与上游一致。
 - 增加 WorkBuddy 实际技能路径与 CLI `codebuddy` 目标目录不一致的说明。
 - 补充 npm 官方源不可达时使用镜像，以及 `ENOTCACHED` 时调用已缓存 `skills.cmd` 的安装回退方法。
